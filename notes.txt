@@ -1,0 +1,11 @@
+Things to practice:
+
+git status
+git add
+git commit
+git push
+git pull
+git branch
+git checkout
+git merge
+git log
